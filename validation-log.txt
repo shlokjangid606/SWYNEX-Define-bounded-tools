@@ -1,0 +1,10 @@
+T01 pass - Normal input: owner asks to change plan
+T02 pass - Missing or empty input: role is empty string
+T03 pass - Constraint violation: role 'admin' is not allowed
+T04 pass - Missing field: requested_action key absent
+T05 pass - Unlisted action 'export all customers' hits default deny
+T06 pass - Destructive action: delete account as owner
+T07 pass - Read ticket allowed for lowest role (requester)
+T08 pass - Oversized field (200 chars) rejected
+T09 pass - All registered tools are read-only
+9/9 passed
